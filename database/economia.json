@@ -1,0 +1,60 @@
+{
+    "920499993201246208": {
+        "carteira": 96.10000000000036,
+        "banco": 2000465,
+        "divida": 0,
+        "xp": 101102,
+        "emprego": "mecanico",
+        "titulo": "jkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "corPerfil": "preto",
+        "background": "preto",
+        "backgroundPersonalizado": null,
+        "backgrounds": {
+            "padrao": true,
+            "vermelho": true,
+            "preto": true,
+            "azul": true,
+            "verde": true,
+            "amarelo": true
+        },
+        "pet": {
+            "id": "fenix",
+            "nome": "Fênix Celestial",
+            "emoji": "🦅",
+            "nivel": 3,
+            "xp": 9,
+            "fome": 85,
+            "felicidade": 95
+        },
+        "inventario": {
+            "arma": 1
+        },
+        "cooldowns": {
+            "daily": 1782959529626,
+            "payday": 1782959556707,
+            "work": 1781643455228,
+            "crime": 1782960807787,
+            "treinar": 1782843225187
+        },
+        "investimentos": {
+            "carteira": {
+                "zent": 0,
+                "zent_preco_medio": 0,
+                "btc": 1,
+                "btc_preco_medio": 4428.9,
+                "zec": 0,
+                "zec_preco_medio": 0
+            },
+            "renda_fixa": {
+                "cdb": {
+                    "valor": 1000,
+                    "vencimento": 1783046766539
+                },
+                "tesouro": {
+                    "valor": 5000,
+                    "vencimento": 1783219672207
+                }
+            }
+        }
+    }
+}
