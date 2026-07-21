@@ -20,7 +20,7 @@ module.exports = {
                 tipo: 'Watching'
             },
             {
-                nome: '56 comandos ativos',
+                nome: '48 comandos ativos',
                 tipo: 'Listening'
             },
             {

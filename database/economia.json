@@ -56,5 +56,42 @@
                 }
             }
         }
+    },
+    "756265204404322487": {
+        "carteira": 0,
+        "banco": 0,
+        "divida": 0,
+        "xp": 0,
+        "emprego": null,
+        "titulo": null,
+        "corPerfil": "padrao",
+        "background": "padrao",
+        "backgroundPersonalizado": null,
+        "backgrounds": {
+            "padrao": true
+        },
+        "pet": null,
+        "inventario": {},
+        "cooldowns": {},
+        "investimentos": {
+            "carteira": {
+                "zent": 0,
+                "zent_preco_medio": 0,
+                "btc": 0,
+                "btc_preco_medio": 0,
+                "zec": 0,
+                "zec_preco_medio": 0
+            },
+            "renda_fixa": {
+                "cdb": {
+                    "valor": 0,
+                    "vencimento": 0
+                },
+                "tesouro": {
+                    "valor": 0,
+                    "vencimento": 0
+                }
+            }
+        }
     }
 }
